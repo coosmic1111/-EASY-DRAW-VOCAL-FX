@@ -1,0 +1,19 @@
+name: Compilar para Windows
+on: [push, workflow_dispatch]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configurar
+        run: cmake -B build -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded
+      - name: Compilar
+        run: cmake --build build --config Release --parallel
+      - name: Probar
+        run: ctest --test-dir build -C Release --output-on-failure
+      - name: Guardar el plugin
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: EasyDraw-Windows
+          path: build/EasyDraw_artefacts/Release/
