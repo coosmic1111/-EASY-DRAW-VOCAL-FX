@@ -1,0 +1,136 @@
+Entorno: Ubuntu 24.04 x86_64, GCC 13, JUCE 8.0.15
+pluginval 1.0.3 (VST3, nivel 10): SUPERADO (sin el validador opcional de Steinberg)
+AddressSanitizer + LeakSanitizer sobre las pruebas: sin errores ni fugas
+NO probado: Windows, macOS, AU, DAWs reales, escucha humana.
+
+Efectos (region 3.0 - 4.0 s)
+  OK    THROW modifica su region (dif 0.388)
+  OK    THROW deja intacto lo anterior
+  OK    THROW deja intacto lo posterior
+  OK    THROW / DIVISIÓN afecta al audio (dif 0.579)
+  OK    THROW / TIEMPO afecta al audio (dif 0.464)
+  OK    THROW / FEEDBACK afecta al audio (dif 0.656)
+  OK    THROW / REPETIR afecta al audio (dif 0.316)
+  OK    THROW / CORTE BAJO afecta al audio (dif 0.573)
+  OK    THROW / CORTE ALTO afecta al audio (dif 0.490)
+  OK    THROW / MEZCLA afecta al audio (dif 0.689)
+  OK    THROW / ENTRADA afecta al audio (dif 0.312)
+  OK    THROW / SALIDA afecta al audio (dif 0.387)
+  OK    REVERSE modifica su region (dif 0.599)
+  OK    REVERSE deja intacto lo anterior
+  OK    REVERSE deja intacto lo posterior
+  OK    REVERSE / ESPACIO afecta al audio (dif 1.257)
+  OK    REVERSE / BRILLO afecta al audio (dif 0.415)
+  OK    REVERSE / ENTRADA afecta al audio (dif 0.803)
+  OK    REVERSE / MODO afecta al audio (dif 0.233)
+  OK    REVERSE / INVERTIR afecta al audio (dif 0.599)
+  OK    STUTTER modifica su region (dif 0.619)
+  OK    STUTTER deja intacto lo anterior
+  OK    STUTTER deja intacto lo posterior
+  OK    STUTTER / REPETIR afecta al audio (dif 0.634)
+  OK    STUTTER / VELOCIDAD afecta al audio (dif 0.648)
+  OK    STUTTER / DIVISIÓN afecta al audio (dif 0.582)
+  OK    STUTTER / DURACIÓN afecta al audio (dif 0.342)
+  OK    STUTTER / INTENSIDAD afecta al audio (dif 0.269)
+  OK    STUTTER / MEZCLA afecta al audio (dif 0.619)
+  OK    TAPE modifica su region (dif 0.911)
+  OK    TAPE deja intacto lo anterior
+  OK    TAPE deja intacto lo posterior
+  OK    TAPE / VELOCIDAD afecta al audio (dif 0.977)
+  OK    TAPE / SATURA afecta al audio (dif 0.322)
+  OK    TAPE / WOW afecta al audio (dif 1.013)
+  OK    TAPE / FLUTTER afecta al audio (dif 0.973)
+  OK    TAPE / DESGASTE afecta al audio (dif 0.378)
+  OK    TAPE / FILTRO afecta al audio (dif 0.805)
+  OK    TAPE / MEZCLA afecta al audio (dif 0.911)
+  OK    DEMON modifica su region (dif 0.789)
+  OK    DEMON deja intacto lo anterior
+  OK    DEMON deja intacto lo posterior
+  OK    DEMON / PITCH afecta al audio (dif 1.120)
+  OK    DEMON / FORMANTE afecta al audio (dif 1.083)
+  OK    DEMON / DISTORSIÓN afecta al audio (dif 0.461)
+  OK    DEMON / SATURA afecta al audio (dif 0.332)
+  OK    DEMON / RESONANCIA afecta al audio (dif 0.785)
+  OK    DEMON / MEZCLA afecta al audio (dif 0.789)
+  OK    DOUBLER modifica su region (dif 0.243)
+  OK    DOUBLER deja intacto lo anterior
+  OK    DOUBLER deja intacto lo posterior
+  OK    DOUBLER / DESAFINAR afecta al audio (dif 0.440)
+  OK    DOUBLER / RETARDO afecta al audio (dif 0.355)
+  OK    DOUBLER / ANCHURA afecta al audio (dif 0.210)
+  OK    DOUBLER / MODULAR afecta al audio (dif 0.384)
+  OK    DOUBLER / MEZCLA afecta al audio (dif 0.406)
+  OK    PHONE modifica su region (dif 0.797)
+  OK    PHONE deja intacto lo anterior
+  OK    PHONE deja intacto lo posterior
+  OK    PHONE / CORTE BAJO afecta al audio (dif 0.803)
+  OK    PHONE / CORTE ALTO afecta al audio (dif 0.602)
+  OK    PHONE / RESONANCIA afecta al audio (dif 0.324)
+  OK    PHONE / DISTORSIÓN afecta al audio (dif 0.334)
+  OK    PHONE / RUIDO afecta al audio (dif 0.031)
+  OK    PHONE / MEZCLA afecta al audio (dif 0.797)
+Detalles DSP
+  OK    Reverse crea cola que entra antes de la palabra
+  OK    Throw deja ecos despues de la region
+  OK    Demon -12 st: 440 Hz pasa a 220 Hz (0.011 vs 0.000)
+  OK    Demon informa su latencia (1024)
+  OK    Se apilan varios efectos en la misma region
+Frecuencias y tamanos de bloque (7 efectos superpuestos)
+  OK    22050 Hz, bloque 1: estable (pico 0.80)
+  OK    22050 Hz, bloque 17: estable (pico 0.80)
+  OK    22050 Hz, bloque 512: estable (pico 0.80)
+  OK    22050 Hz, bloque 8192: estable (pico 0.80)
+  OK    44100 Hz, bloque 1: estable (pico 0.88)
+  OK    44100 Hz, bloque 17: estable (pico 0.88)
+  OK    44100 Hz, bloque 512: estable (pico 0.88)
+  OK    44100 Hz, bloque 8192: estable (pico 0.88)
+  OK    48000 Hz, bloque 1: estable (pico 0.80)
+  OK    48000 Hz, bloque 17: estable (pico 0.80)
+  OK    48000 Hz, bloque 512: estable (pico 0.80)
+  OK    48000 Hz, bloque 8192: estable (pico 0.80)
+  OK    96000 Hz, bloque 17: estable (pico 0.80)
+  OK    96000 Hz, bloque 512: estable (pico 0.80)
+  OK    96000 Hz, bloque 8192: estable (pico 0.80)
+  OK    192000 Hz, bloque 17: estable (pico 0.86)
+  OK    192000 Hz, bloque 512: estable (pico 0.86)
+  OK    192000 Hz, bloque 8192: estable (pico 0.86)
+  OK    Sin reservas de memoria en el motor de audio (0)
+Plugin completo
+  OK    Importa WAV
+  OK    Remuestrea 44.1 -> 48 kHz conservando la duracion
+  OK    Importa AIFF mono
+  OK    Preset 'Todo junto' crea 7 regiones
+  OK    Play produce audio
+  OK    El cursor avanza
+  OK    Oir seleccion suena solo el rango
+  OK    Repetir vuelve a empezar
+  OK    Desactivar en marcha sin clic (0.068)
+  OK    processBlock no reserva memoria (0)
+  OK    Cortar divide en dos
+  OK    Deshacer y rehacer
+  OK    Cada region guarda sus propios parametros
+  OK    Estado del DAW: recupera regiones y parametros
+  OK    Estado: recupera audio y Dry/Wet
+  OK    Guarda preset
+  OK    Carga preset
+  OK    Ignora un estado corrupto
+  OK    Exporta WAV procesado
+  OK    Se niega a sobrescribir el original
+  OK    El archivo original queda intacto
+  OK    EN VIVO captura la entrada
+Con transporte de DAW simulado
+  OK    Toma el tempo del DAW
+  OK    EN VIVO: la reversa suena en la segunda pasada (bloques mayores que lo preparado)
+  OK    EN VIVO: fuera de la region la senal pasa intacta
+  OK    EN VIVO: sin reservas en processBlock
+  OK    Acepta bus mono
+  OK    Procesa en mono
+  OK    Raton: dibujar crea una region
+  OK    Raton: redimensionar desde el extremo
+  OK    Raton: mover la region
+  OK    Raton: cortar
+  OK    Raton: borrar
+  OK    Raton: seleccionar un rango
+  OK    Aplicar asigna el efecto elegido a la seleccion
+
+124/124 comprobaciones correctas
